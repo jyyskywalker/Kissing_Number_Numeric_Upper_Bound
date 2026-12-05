@@ -1,0 +1,20 @@
+{
+  "utc": 1796402997.7326279,
+  "platform": "Darwin arm64",
+  "julia": "1.12.1",
+  "Nemo": "0.51.1",
+  "exit_code": 0,
+  "target": "33873/25",
+  "integer_bound": 1354,
+  "certificate_sha256": "8258a231df514f8f6949c068b676aedb1952e593ac251d3e5a7862bc4e3570a5",
+  "full_exact_identities": true,
+  "rigorous_positive_blocks": 88,
+  "repair": false,
+  "whitening": false,
+  "seconds": 203.9211699962616,
+  "algebra_and_positivity_controls_passed": 10,
+  "gzip_decompression_roundtrip_SHA256_passed": true,
+  "python_exact_objective_check_passed": true,
+  "reconstructed_layout_matches_independent_python_inventory": true,
+  "wrong_release_asset_rejected": true
+}

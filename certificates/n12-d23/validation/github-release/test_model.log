@@ -1,0 +1,6 @@
+Precompiling packages...
+   2488.4 ms  ✓ TestExt (serial)
+  1 dependency successfully precompiled in 3 seconds
+EXACT_KERNEL_CONSTRUCTED terms=0
+Test Summary:                               | Pass  Total  Time
+original model algebra and rigorous PD gate |   10     10  3.9s

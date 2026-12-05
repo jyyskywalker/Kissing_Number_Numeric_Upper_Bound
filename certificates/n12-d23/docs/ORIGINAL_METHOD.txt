@@ -1,0 +1,57 @@
+N12, degree23: exact certificate method
+
+All criteria below passed in the archived logs. Re-run the portable verifier to independently verify the witness.
+
+The rational target is B=33873/25=1354.92. The previously displayed1354.9111
+was a truncated numerical value (the old solver log gives approximately1354.911157),
+so imposing1354.9111 itself would be unjustified. The target has a small positive slack.
+
+There are24 symmetric positive semidefinite kernel matrices F_k, k=0,...,23,
+47 nonnegative scalar a_k, k=0,...,46, two univariate Gram matrices and15
+symmetry-reduced trivariate Gram matrices. All88 objects are stored as exact rational
+matrices. Strict positive definiteness is sufficient for positive semidefiniteness.
+
+The verifier constructs the normalized Gegenbauer polynomials over QQ. It constructs
+the symmetric three-point polynomial F by exact symmetrization, and verifies:
+
+1 + sum a_k P_k^12(w) +3F(w,w,1) +s_0(w) +(w+1)(1/2-w)s_1(w) =0,
+F(u,v,t) +sum_j weight_j(u,v,t) S_j(u,v,t)=0,
+1 +sum a_k +sum entries(F_0)=B.
+
+All identities are full polynomial identities over QQ, not comparisons at sample points
+and not tolerance tests. Trivariate symmetric identities are represented in the algebraically
+independent elementary invariants e1=u+v+t,e2=uv+vt+tu,e3=uvt. The reduction from raw
+variables uses exact leading-term subtraction and fails if a nonsymmetric remainder is found.
+
+The five nonnegative weights on the feasible triple domain are1, sum q_i,
+sum_{i<j} q_i q_j, product q_i and1+2uvt-u^2-v^2-t^2, with
+q_i=(x_i+1)(1/2-x_i). Gram positivity is proved using outward-rounded Arb
+Cholesky applied to enclosures of exact rational entries. Failure or undecidability is
+never interpreted as success. The portable verifier only needs Nemo, LinearAlgebra and SHA;
+the existing-project verifier uses the same rigorous routine from ClusteredLowRankSolver.
+
+These are the three-point upper-bound conditions in Leijenhorst and de Laat,
+Solving clustered low-rank semidefinite programs arising from polynomial optimization,
+Mathematical Programming Computation16(2024),503-534, Section6.1,
+https://doi.org/10.1007/s12532-024-00264-w .
+
+If all criteria pass, the theorem gives tau_12 <=33873/25. Since tau_12 is an integer,
+tau_12 <=1354. Ordinary numerical convergence by itself does not establish this conclusion.
+
+The rational verification is independent of the GPU solver: it does not read the sampled
+SDP, numerical preconditioners, approximate residuals or any GPU result during verification.
+Those are only used to find a candidate. A complete exactly verified candidate is a proof
+even if the numerical fixed-target feasibility solve has not minimized its duality gap.
+
+Why the symmetry-reduced Gram polynomials are sums of squares:
+The trivial representation uses norm1. For the sign representation, its invariant norm
+is the discriminant (u-v)^2(v-t)^2(t-u)^2. In elementary invariants it is
+e1^2 e2^2 -4e2^3 -4e1^3 e3 -27e3^2 +18e1e2e3.
+For the standard representation, define g=(2u-v-t,2vt-ut-uv)^T and
+h=(v-t,ut-uv)^T. Its two-by-two norm matrix is
+  [[2e1^2-6e2, -e1e2+9e3],[-e1e2+9e3, 2e2^2-6e1e3]]
+  = (1/2)g g^T +(3/2)h h^T.
+Thus a PSD Gram matrix contracted with the invariant monomials and these norm
+matrices is a nonnegative polynomial for every real triple. These norm identities
+were independently expanded and verified symbolically using SymPy1.14.0 in addition
+to their use in the Nemo certificate checker.
