@@ -1,0 +1,16 @@
+{
+  "stage": "passed",
+  "utc": 1796328862.5300856,
+  "seconds": 507.5696482658386,
+  "exit_code": 0,
+  "failure": null,
+  "full_exact_identities": true,
+  "positive_blocks": 88,
+  "objective": "33873/25",
+  "integer_bound": 1354,
+  "no_whitening": true,
+  "no_repair": true,
+  "peak_rss": 3953872896,
+  "certificate_sha256": "8258a231df514f8f6949c068b676aedb1952e593ac251d3e5a7862bc4e3570a5",
+  "core_sha256": "2e5d7f1bd21f4799d7fb91e2fcb7f85f86540e04005e7011367d2a388210c78c"
+}
