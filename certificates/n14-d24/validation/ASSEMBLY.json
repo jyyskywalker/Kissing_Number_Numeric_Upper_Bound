@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-06",
+  "n": 14,
+  "d": 24,
+  "target": "31739/10",
+  "integer_bound": 3173,
+  "witness_sha256": "e026339e1eeeb6b393f0836effd9bf94d0caba9148c3dff8b493762504998c80",
+  "historical_independent_full_verification": {
+    "exit_code": 0,
+    "exact_identities": true,
+    "rigorous_PD_blocks": 91,
+    "all_dimensions_match_current_inventory": true,
+    "verifier_core_identical": true
+  },
+  "release_assembly_checks": {
+    "gzip_full_roundtrip_size_and_raw_sha256": true,
+    "actual_witness_all_91_keys_and_shapes": true,
+    "python_exact_objective": true,
+    "julia_model_algebra_and_PD_gate_controls": 10,
+    "transport_integrity_controls": 5,
+    "independent_layout_equals_julia_layout": true,
+    "public_entrypoint_rejects_wrong_witness": true
+  },
+  "full_public_wrapper_rerun_during_assembly": false,
+  "scope_note": "The complete witness was independently verified on the server using this byte-identical core with repair=false. Assembly executes the added transport/layout/objective checks and mathematical controls, without repeating the expensive full certificate verification. Recipients can run verify.jl to obtain their own fresh full verification receipt."
+}

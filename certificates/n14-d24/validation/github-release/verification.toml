@@ -1,0 +1,12 @@
+julia_version = "1.12.1"
+target = "31739/10"
+integer_bound = 3173
+d = 24
+nemo_version = "0.51.1"
+certificate_sha256 = "e026339e1eeeb6b393f0836effd9bf94d0caba9148c3dff8b493762504998c80"
+seconds = 960.7039999961853
+no_repair = true
+exact_polynomial_identities = true
+rigorously_positive_blocks = 91
+no_whitening = true
+n = 14
