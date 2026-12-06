@@ -1,3 +1,4 @@
 # Auto detect text files and perform LF normalization
 * text=auto
 certificates/n12-d23/** text eol=lf
+certificates/n14-d24/** text eol=lf
