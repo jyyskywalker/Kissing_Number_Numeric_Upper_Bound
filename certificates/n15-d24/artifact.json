@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "n": 15,
+  "d": 24,
+  "cos_theta": "1/2",
+  "SOS_total_degree": 48,
+  "target": "48529/10",
+  "target_decimal": "4852.90",
+  "integer_bound": 4852,
+  "positive_blocks": 91,
+  "coordinate_system": "original unwhitened rational polynomial model",
+  "witness": {
+    "filename": "certificate.txt",
+    "bytes": 1881802591,
+    "sha256": "2e913cc2782637fc726afdf0d8bad2d636fb10f14194388669b5f8c35cabbf2a"
+  },
+  "release_asset": {
+    "filename": "n15-d24-B4852p90-certificate.txt.gz",
+    "bytes": 569670824,
+    "sha256": "2531cdda2ad7f66c5ef2fb36e84cb1e21db8e11c973dd0d3de0994b8e12d439d"
+  },
+  "verifier_core_sha256": "2e5d7f1bd21f4799d7fb91e2fcb7f85f86540e04005e7011367d2a388210c78c",
+  "verification": {
+    "identities": "exact rational polynomial coefficient identities",
+    "positivity": "rigorous outward-rounded Arb Cholesky of rational input enclosures",
+    "requires_GPU": false,
+    "requires_SDP_solver": false,
+    "repairs_during_verification": false
+  },
+  "claim_scope": "Feasible rational witness; no claim of SDP optimality or priority over other publications."
+}
