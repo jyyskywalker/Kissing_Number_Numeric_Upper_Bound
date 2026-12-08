@@ -1,0 +1,6 @@
+[deps]
+Nemo = "2edaba10-b0f1-5616-af89-8c11ac63239a"
+
+[compat]
+Nemo = "=0.51.1"
+julia = "1.12"

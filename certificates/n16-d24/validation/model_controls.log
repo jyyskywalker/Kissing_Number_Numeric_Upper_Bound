@@ -1,0 +1,3 @@
+EXACT_KERNEL_CONSTRUCTED terms=0
+Test Summary:                               | Pass  Total  Time
+original model algebra and rigorous PD gate |   10     10  2.3s
