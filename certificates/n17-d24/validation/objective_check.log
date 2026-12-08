@@ -1,0 +1,2 @@
+PARTIAL_OBJECTIVE_CHECK_OK B=109579/10=10957.90; all 49 a_k nonnegative
+This does not verify the polynomial identities or all PSD matrices; run verify.jl.
