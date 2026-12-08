@@ -22,3 +22,7 @@ link and instructions for running the exact verifier.
 The [dimension 17 rational certificate](certificates/n17-d24/README.md) proves
 that the kissing number is at most **10957**. It includes the witness download
 link and instructions for running the exact verifier.
+
+The [dimension 18 rational certificate](certificates/n18-d24/README.md) proves
+that the kissing number is at most **16380**. It includes the witness download
+link and instructions for running the exact verifier.
