@@ -1,0 +1,10 @@
+{
+  "n": 17,
+  "d": 25,
+  "target": "219099/20",
+  "integer_bound": 10954,
+  "full_exact_identities": true,
+  "rigorously_positive_blocks": 94,
+  "certificate_sha256": "5bdf4fdb972145f1ccf27bf4271f7e9e383c90d60aff0e2109cd1d0ca629f2b8",
+  "exit_code": 0
+}
