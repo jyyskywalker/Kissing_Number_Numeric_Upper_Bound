@@ -1,0 +1,286 @@
+n = 18
+target = "327519/20"
+d = 25
+
+[[blocks]]
+key = "(:F, 0)"
+dimension = 26
+[[blocks]]
+key = "(:F, 1)"
+dimension = 25
+[[blocks]]
+key = "(:F, 2)"
+dimension = 24
+[[blocks]]
+key = "(:F, 3)"
+dimension = 23
+[[blocks]]
+key = "(:F, 4)"
+dimension = 22
+[[blocks]]
+key = "(:F, 5)"
+dimension = 21
+[[blocks]]
+key = "(:F, 6)"
+dimension = 20
+[[blocks]]
+key = "(:F, 7)"
+dimension = 19
+[[blocks]]
+key = "(:F, 8)"
+dimension = 18
+[[blocks]]
+key = "(:F, 9)"
+dimension = 17
+[[blocks]]
+key = "(:F, 10)"
+dimension = 16
+[[blocks]]
+key = "(:F, 11)"
+dimension = 15
+[[blocks]]
+key = "(:F, 12)"
+dimension = 14
+[[blocks]]
+key = "(:F, 13)"
+dimension = 13
+[[blocks]]
+key = "(:F, 14)"
+dimension = 12
+[[blocks]]
+key = "(:F, 15)"
+dimension = 11
+[[blocks]]
+key = "(:F, 16)"
+dimension = 10
+[[blocks]]
+key = "(:F, 17)"
+dimension = 9
+[[blocks]]
+key = "(:F, 18)"
+dimension = 8
+[[blocks]]
+key = "(:F, 19)"
+dimension = 7
+[[blocks]]
+key = "(:F, 20)"
+dimension = 6
+[[blocks]]
+key = "(:F, 21)"
+dimension = 5
+[[blocks]]
+key = "(:F, 22)"
+dimension = 4
+[[blocks]]
+key = "(:F, 23)"
+dimension = 3
+[[blocks]]
+key = "(:F, 24)"
+dimension = 2
+[[blocks]]
+key = "(:F, 25)"
+dimension = 1
+[[blocks]]
+key = "(:a, 0)"
+dimension = 1
+[[blocks]]
+key = "(:a, 1)"
+dimension = 1
+[[blocks]]
+key = "(:a, 2)"
+dimension = 1
+[[blocks]]
+key = "(:a, 3)"
+dimension = 1
+[[blocks]]
+key = "(:a, 4)"
+dimension = 1
+[[blocks]]
+key = "(:a, 5)"
+dimension = 1
+[[blocks]]
+key = "(:a, 6)"
+dimension = 1
+[[blocks]]
+key = "(:a, 7)"
+dimension = 1
+[[blocks]]
+key = "(:a, 8)"
+dimension = 1
+[[blocks]]
+key = "(:a, 9)"
+dimension = 1
+[[blocks]]
+key = "(:a, 10)"
+dimension = 1
+[[blocks]]
+key = "(:a, 11)"
+dimension = 1
+[[blocks]]
+key = "(:a, 12)"
+dimension = 1
+[[blocks]]
+key = "(:a, 13)"
+dimension = 1
+[[blocks]]
+key = "(:a, 14)"
+dimension = 1
+[[blocks]]
+key = "(:a, 15)"
+dimension = 1
+[[blocks]]
+key = "(:a, 16)"
+dimension = 1
+[[blocks]]
+key = "(:a, 17)"
+dimension = 1
+[[blocks]]
+key = "(:a, 18)"
+dimension = 1
+[[blocks]]
+key = "(:a, 19)"
+dimension = 1
+[[blocks]]
+key = "(:a, 20)"
+dimension = 1
+[[blocks]]
+key = "(:a, 21)"
+dimension = 1
+[[blocks]]
+key = "(:a, 22)"
+dimension = 1
+[[blocks]]
+key = "(:a, 23)"
+dimension = 1
+[[blocks]]
+key = "(:a, 24)"
+dimension = 1
+[[blocks]]
+key = "(:a, 25)"
+dimension = 1
+[[blocks]]
+key = "(:a, 26)"
+dimension = 1
+[[blocks]]
+key = "(:a, 27)"
+dimension = 1
+[[blocks]]
+key = "(:a, 28)"
+dimension = 1
+[[blocks]]
+key = "(:a, 29)"
+dimension = 1
+[[blocks]]
+key = "(:a, 30)"
+dimension = 1
+[[blocks]]
+key = "(:a, 31)"
+dimension = 1
+[[blocks]]
+key = "(:a, 32)"
+dimension = 1
+[[blocks]]
+key = "(:a, 33)"
+dimension = 1
+[[blocks]]
+key = "(:a, 34)"
+dimension = 1
+[[blocks]]
+key = "(:a, 35)"
+dimension = 1
+[[blocks]]
+key = "(:a, 36)"
+dimension = 1
+[[blocks]]
+key = "(:a, 37)"
+dimension = 1
+[[blocks]]
+key = "(:a, 38)"
+dimension = 1
+[[blocks]]
+key = "(:a, 39)"
+dimension = 1
+[[blocks]]
+key = "(:a, 40)"
+dimension = 1
+[[blocks]]
+key = "(:a, 41)"
+dimension = 1
+[[blocks]]
+key = "(:a, 42)"
+dimension = 1
+[[blocks]]
+key = "(:a, 43)"
+dimension = 1
+[[blocks]]
+key = "(:a, 44)"
+dimension = 1
+[[blocks]]
+key = "(:a, 45)"
+dimension = 1
+[[blocks]]
+key = "(:a, 46)"
+dimension = 1
+[[blocks]]
+key = "(:a, 47)"
+dimension = 1
+[[blocks]]
+key = "(:a, 48)"
+dimension = 1
+[[blocks]]
+key = "(:a, 49)"
+dimension = 1
+[[blocks]]
+key = "(:a, 50)"
+dimension = 1
+[[blocks]]
+key = "(:univariatesos, 1)"
+dimension = 26
+[[blocks]]
+key = "(:univariatesos, 2)"
+dimension = 25
+[[blocks]]
+key = "(:trivariatesos, 1, 1)"
+dimension = 640
+[[blocks]]
+key = "(:trivariatesos, 1, 2)"
+dimension = 458
+[[blocks]]
+key = "(:trivariatesos, 1, 3)"
+dimension = 1089
+[[blocks]]
+key = "(:trivariatesos, 2, 1)"
+dimension = 575
+[[blocks]]
+key = "(:trivariatesos, 2, 2)"
+dimension = 406
+[[blocks]]
+key = "(:trivariatesos, 2, 3)"
+dimension = 972
+[[blocks]]
+key = "(:trivariatesos, 3, 1)"
+dimension = 514
+[[blocks]]
+key = "(:trivariatesos, 3, 2)"
+dimension = 358
+[[blocks]]
+key = "(:trivariatesos, 3, 3)"
+dimension = 864
+[[blocks]]
+key = "(:trivariatesos, 4, 1)"
+dimension = 458
+[[blocks]]
+key = "(:trivariatesos, 4, 2)"
+dimension = 314
+[[blocks]]
+key = "(:trivariatesos, 4, 3)"
+dimension = 764
+[[blocks]]
+key = "(:trivariatesos, 5, 1)"
+dimension = 514
+[[blocks]]
+key = "(:trivariatesos, 5, 2)"
+dimension = 358
+[[blocks]]
+key = "(:trivariatesos, 5, 3)"
+dimension = 864
