@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-09",
+  "n": 18,
+  "d": 25,
+  "target": "327519/20",
+  "integer_bound": 16375,
+  "witness_sha256": "528837a453762cfc26e619a33c68437552e18db0e8559ebf1979a93dc1cdde40",
+  "historical_independent_full_verification": {
+    "exit_code": 0,
+    "exact_identities": true,
+    "rigorous_PD_blocks": 94,
+    "all_dimensions_match_current_inventory": true,
+    "verifier_core_identical": true
+  },
+  "release_assembly_checks": {
+    "gzip_full_roundtrip_size_and_raw_sha256": true,
+    "actual_witness_all_94_keys_and_shapes": true,
+    "python_exact_objective": true,
+    "julia_model_algebra_and_PD_gate_controls": 10,
+    "transport_integrity_controls": 5,
+    "independent_layout_equals_julia_layout": true,
+    "public_entrypoint_rejects_wrong_witness": true
+  },
+  "full_public_wrapper_rerun_during_assembly": false,
+  "scope_note": "The server independently verified the complete witness with this byte-identical core and repair=false. Assembly checks transport, layout, objective and mathematical controls, without repeating the full expensive verification. Run verify.jl for a fresh full receipt."
+}
