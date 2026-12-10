@@ -1,0 +1,11 @@
+include(joinpath(@__DIR__,"portable_exact_core.jl"));using .ExactThreePoint,Nemo,SHA
+const X=ExactThreePoint;const N=parse(Int,ARGS[1]);const D=parse(Int,ARGS[2]);const B=X.parseq(ARGS[3]);const R=@__DIR__
+path=joinpath(R,"certificate.txt");mats=X.read_witness(path,N,D,B)
+println("ORIGINAL_COORDINATES_ONLY no_whitening=true no_repair=true");flush(stdout)
+X.identities(N,D,B,mats;repair=false)
+X.certify_pd(mats,D;prec=512,maxprec=4096)
+hash=bytes2hex(open(sha256,path));count=length(X.keys_for(D))
+open(joinpath(R,"VERIFIED.txt"),"w") do f
+ println(f,"Exact rational three-point certificate verified.\nn=$(N) d=$(D)\nB=$(B)\nFull polynomial identities exactly zero.\nAll $(count) blocks rigorously positive definite.\nNo whitening or repair during this verification.\ncertificate_sha256=",hash)
+end
+println("EXACT_CERTIFICATE_VERIFIED n=",N," d=",D," B=",B," blocks=",count," sha256=",hash);flush(stdout)

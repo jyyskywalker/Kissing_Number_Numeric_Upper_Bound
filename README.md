@@ -15,9 +15,10 @@ The [dimension 15 rational certificate](certificates/n15-d24/README.md) proves
 that the kissing number is at most **4852**. It includes the witness download
 link and instructions for running the exact verifier.
 
-The [dimension 16 rational certificate](certificates/n16-d24/README.md) proves
-that the kissing number is at most **7314**. It includes the witness download
-link and instructions for running the exact verifier.
+The [dimension 16 rational certificate for d = 25](certificates/n16-d25/README.md)
+proves that the kissing number is at most **7313**. The earlier
+[d = 24 certificate](certificates/n16-d24/README.md) gives an upper bound of
+**7314**. Both include witness download links and verification instructions.
 
 The [dimension 17 rational certificate for d = 25](certificates/n17-d25/README.md)
 proves that the kissing number is at most **10954**. The earlier
