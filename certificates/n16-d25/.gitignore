@@ -1,0 +1,6 @@
+/data/
+/downloads/
+/release-assets/
+/artifacts/
+__pycache__/
+*.building
